@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Dinámico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Menú Principal -->
+    <nav class="menu">
+        <ul class="menu-list" id="mainMenu">
+            <!-- El menú se genera aquí dinámicamente -->
+        </ul>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="content">
+        <div id="content-display">
+            <h1>Bienvenido a Nuestro Sitio</h1>
+            <p>Selecciona una opción del menú para ver el contenido.</p>
+        </div>
+    </main>
+
+    <!-- Panel de Administración -->
+    <div class="admin-panel">
+        <button class="btn-toggle" onclick="toggleAdminPanel()">
+            <i class="fas fa-cog"></i> Administrar Menús
+        </button>
+        
+        <div class="admin-form" id="adminForm">
+            <h2>Agregar Nuevo Menú</h2>
+            <form id="menuForm">
+                <input type="hidden" id="editId" value="">
+                
+                <div class="form-group">
+                    <label for="name">Nombre del Menú:</label>
+                    <input type="text" id="name" required placeholder="Ej: Galería, Blog, etc.">
+                </div>
+                
+                <div class="form-group">
+                    <label for="link">Enlace:</label>
+                    <input type="text" id="link" required placeholder="Ej: /galeria, /blog">
+                </div>
+                
+                <div class="form-group">
+                    <label for="title">Título del Contenido:</label>
+                    <input type="text" id="title" required placeholder="Título que se mostrará">
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Descripción:</label>
+                    <textarea id="description" required placeholder="Descripción del contenido" rows="3"></textarea>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-save"></i> Guardar Menú
+                    </button>
+                    <button type="button" class="btn-secondary" onclick="resetForm()">
+                        <i class="fas fa-times"></i> Cancelar
+                    </button>
+                </div>
+            </form>
+
+            <div class="menu-items-list">
+                <h3>Menús Existentes</h3>
+                <div id="menuItems">
+                    <!-- Los menús se listan aquí -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js"></script>
+</body>
+</html>

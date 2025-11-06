@@ -1,0 +1,79 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Inicio",
+      "link": "/inicio",
+      "content": {
+        "title": "Bienvenido a Nuestra Empresa",
+        "description": "Somos líderes en soluciones innovadoras para tu negocio. Ofrecemos servicios de calidad que se adaptan a tus necesidades.",
+        "sections": [
+          {
+            "title": "Misión",
+            "content": "Proporcionar soluciones excepcionales que superen las expectativas de nuestros clientes mediante la innovación y calidad."
+          },
+          {
+            "title": "Visión",
+            "content": "Ser reconocidos como la empresa líder en nuestro sector, manteniendo siempre nuestros valores de integridad y excelencia."
+          },
+          {
+            "title": "Valores",
+            "content": "Compromiso, Innovación, Calidad, Trabajo en equipo y Responsabilidad social."
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "Servicios",
+      "link": "/servicios",
+      "content": {
+        "title": "Nuestros Servicios",
+        "description": "Ofrecemos una amplia gama de servicios profesionales diseñados para impulsar el crecimiento de tu empresa.",
+        "sections": [
+          {
+            "title": "Desarrollo Web",
+            "content": "Creación de sitios web modernos, responsivos y optimizados para todos los dispositivos."
+          },
+          {
+            "title": "Consultoría IT",
+            "content": "Asesoramiento especializado en tecnología para optimizar tus procesos empresariales."
+          },
+          {
+            "title": "Marketing Digital",
+            "content": "Estrategias de marketing online para aumentar tu presencia y captar nuevos clientes."
+          },
+          {
+            "title": "Soporte Técnico",
+            "content": "Soporte continuo y mantenimiento para garantizar el funcionamiento óptimo de tus sistemas."
+          }
+        ],
+        "footer": "Todos nuestros servicios incluyen seguimiento personalizado y adaptación continua a tus necesidades específicas."
+      }
+    },
+    {
+      "id": 3,
+      "name": "Productos",
+      "link": "/productos",
+      "content": {
+        "title": "Nuestros Productos",
+        "description": "Descubre nuestra línea de productos innovadores diseñados para simplificar y mejorar tu día a día.",
+        "sections": [
+          {
+            "title": "Software Empresarial",
+            "content": "Solución integral para la gestión de tu empresa, incluyendo contabilidad, inventario y recursos humanos."
+          },
+          {
+            "title": "Aplicaciones Móviles",
+            "content": "Desarrollo de aplicaciones nativas e híbridas para iOS y Android, adaptadas a tus necesidades."
+          },
+          {
+            "title": "E-commerce",
+            "content": "Plataformas de comercio electrónico completas con pasarelas de pago integradas."
+          }
+        ],
+        "footer": "¿Interesado en alguno de nuestros productos? Contáctanos para una demostración personalizada."
+      }
+    }
+  ]
+}
